@@ -28,5 +28,5 @@ Este tipo de proyecto puede servir como base para sistemas más avanzados, como 
 | Arduino Nano         | ![arduino](img/uno-r3-smd.jpg)                                    |
 | Keypad matricial 4x4 | ![teclado](img/keypad-4x4.webp)                                   |
 | LED                  | ![led](img/Led.Rojo_.webp)                                    |
-| Resistencia 220      | ![Vista](img/5186-0-1739567595.jpg)
+| Resistencia 220Ω      | ![Vista](img/5186-0-1739567595.jpg)
 | Cables de conexión   | ![Cables](img/cable-jumper-dupont-hembra-a-macho-10cm-20und.jpg) |
